@@ -1,0 +1,106 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+ font-family: 'Helvetica Neue', Arial, sans-serif;
+}
+
+html, body{
+  
+     height: 100%;
+     width: 100%;
+}
+.parent{
+  min-height: 100vh;
+  width: 100%;
+  background-color: #111;
+  padding: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+
+}
+.card{
+  height: 320px;
+  width: 310px;
+  background-color: #fff;
+  border-radius: 30px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+}
+.card .top{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.top img{
+  height: 32px;
+  width: 32px;
+  border: 1px solid black;
+  border-radius: 50%;
+  padding: 2px;
+}
+.top button{
+  display: flex;
+  align-items: center;
+  padding: 4px;
+  border: 1px solid black;
+  gap: 5px;
+}
+.center{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.center h3{
+  padding-top: 15px;
+  padding-bottom: 10px;
+  
+}
+.center h3 span{
+  color: gray;
+  font-size: 13px;
+  padding: 3px;
+  margin-left: 5px;
+}
+.center h2{
+     padding-top: 4px;
+     padding-bottom: 6px;
+}
+.center div{
+  display: flex;
+  gap: 20px;
+  padding-top: 15px;
+  padding-bottom: 30px;
+}
+.center div h5{
+  padding: 6px;
+  background-color: rgb(233, 230, 230);
+  width: 80px;
+  border-radius: 5px;
+  text-align: center;
+}
+.bottom{
+  
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 15px;
+}
+.bottom div{
+  display: flex;
+  flex-direction: column;
+  
+}
+.bottom button{
+   background-color: black;
+   color: white;
+   border: 1px solid black;
+   padding: 8px;
+   border-radius: 5px;
+}
+.bottom div p{
+  color: gray;
+  font-size: 10px;
+}
